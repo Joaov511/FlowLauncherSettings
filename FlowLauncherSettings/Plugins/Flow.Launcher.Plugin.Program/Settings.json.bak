@@ -1,0 +1,34 @@
+{
+  "LastIndexTime": "2026-06-28T20:30:11.3459176-03:00",
+  "ProgramSources": [],
+  "DisabledProgramSources": [
+    {
+      "Location": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Batman Arkham Asylum Game of the Year Edition",
+      "Name": "Play Batman Arkham Asylum",
+      "Enabled": false,
+      "UniqueIdentifier": "c:\\programdata\\microsoft\\windows\\start menu\\programs\\batman arkham asylum game of the year edition\\play batman arkham asylum.lnk"
+    }
+  ],
+  "CustomSuffixes": [],
+  "CustomProtocols": [],
+  "BuiltinSuffixesStatus": {
+    "exe": true,
+    "appref-ms": true,
+    "lnk": true
+  },
+  "BuiltinProtocolsStatus": {
+    "steam": true,
+    "epic": true,
+    "http": false
+  },
+  "UseCustomSuffixes": false,
+  "UseCustomProtocols": false,
+  "EnableStartMenuSource": true,
+  "EnableDescription": false,
+  "HideAppsPath": true,
+  "HideUninstallers": false,
+  "EnableRegistrySource": true,
+  "EnablePathSource": false,
+  "EnableUWP": true,
+  "HideDuplicatedWindowsApp": false
+}

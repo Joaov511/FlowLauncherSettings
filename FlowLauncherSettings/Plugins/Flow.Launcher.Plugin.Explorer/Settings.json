@@ -1,0 +1,72 @@
+{
+  "MaxResult": 100,
+  "QuickAccessLinks": [
+    {
+      "Path": "C:\\Users\\jv232\\Downloads\\xenia_manager\\XeniaManager.exe",
+      "Type": 2,
+      "Name": "XeniaManager.exe"
+    },
+    {
+      "Path": "C:\\Scripts\\PersonalScripts\\BitwardenBackup\\bwvault.bat",
+      "Type": 2,
+      "Name": "bwvault.bat"
+    },
+    {
+      "Path": "C:\\Games\\Forza Horizon 6\\forzahorizon6.exe",
+      "Type": 2,
+      "Name": "forzahorizon6.exe"
+    },
+    {
+      "Path": "C:\\Games\\007 First Light\\Retail\\007FirstLight.exe",
+      "Type": 2,
+      "Name": "007FirstLight.exe"
+    },
+    {
+      "Path": "C:\\Users\\jv232\\Downloads\\OptiscalerClient-1.0.5-windows-x64\\OptiscalerClient.exe",
+      "Type": 2,
+      "Name": "OptiscalerClient.exe"
+    }
+  ],
+  "IndexSearchExcludedSubdirectoryPaths": [],
+  "EditorPath": "",
+  "FolderEditorPath": "",
+  "ShellPath": "cmd",
+  "ExcludedFileTypes": "",
+  "UseLocationAsWorkingDir": false,
+  "ShowInlinedWindowsContextMenu": false,
+  "WindowsContextMenuIncludedItems": "",
+  "WindowsContextMenuExcludedItems": "",
+  "DefaultOpenFolderInFileManager": false,
+  "DisplayMoreInformationInToolTip": false,
+  "BoostHomeFolderScore": true,
+  "SearchActionKeyword": "*",
+  "SearchActionKeywordEnabled": true,
+  "FileContentSearchActionKeyword": "doc:",
+  "FileContentSearchKeywordEnabled": true,
+  "PathSearchActionKeyword": "*",
+  "PathSearchKeywordEnabled": false,
+  "IndexSearchActionKeyword": "*",
+  "IndexSearchKeywordEnabled": false,
+  "QuickAccessActionKeyword": "*",
+  "QuickAccessKeywordEnabled": false,
+  "FolderSearchActionKeyword": "*",
+  "FolderSearchKeywordEnabled": false,
+  "FileSearchActionKeyword": "*",
+  "FileSearchKeywordEnabled": false,
+  "WarnWindowsSearchServiceOff": true,
+  "ShowFileSizeInPreviewPanel": true,
+  "ShowCreatedDateInPreviewPanel": true,
+  "ShowModifiedDateInPreviewPanel": true,
+  "ShowFileAgeInPreviewPanel": false,
+  "PreviewPanelDateFormat": "yyyy-MM-dd",
+  "PreviewPanelTimeFormat": "HH:mm",
+  "IndexSearchEngine": 1,
+  "PathEnumerationEngine": 1,
+  "ContentSearchEngine": 1,
+  "EverythingInstalledPath": "C:\\Program Files\\Everything\\Everything.exe",
+  "SortOption": 1,
+  "EnableEverythingContentSearch": false,
+  "EverythingEnabled": true,
+  "EverythingSearchFullPath": false,
+  "EverythingEnableRunCount": true
+}

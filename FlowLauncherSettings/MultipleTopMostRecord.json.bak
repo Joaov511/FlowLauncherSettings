@@ -1,0 +1,140 @@
+{
+  "records": {
+    "horizon zero dawn": [
+      {
+        "Title": "Horizon - Zero Dawn Remastered.lnk",
+        "SubTitle": "C:\\Users\\Public\\Desktop",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "odysse": [
+      {
+        "Title": "ACOdyssey.exe",
+        "SubTitle": "C:\\Program Files (x86)\\Ubisoft\\Ubisoft Game Launcher\\games\\Assassin\u0027s Creed Odyssey",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "ffxvi": [
+      {
+        "Title": "ffxvi.exe",
+        "SubTitle": "C:\\Games\\FINAL FANTASY XVI",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "adre": [
+      {
+        "Title": "AMD Software\uA789 Adrenalin Edition.lnk",
+        "SubTitle": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\AMD Software\uA789 Adrenalin Edition",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "msi": [
+      {
+        "Title": "MSI Afterburner",
+        "SubTitle": "",
+        "PluginID": "791FC278BA414111B8D1886DFE447410",
+        "RecordKey": null
+      }
+    ],
+    "rts_": [
+      {
+        "Title": "rts_run.bat",
+        "SubTitle": "C:\\Scripts\\RTSS_HWINFO",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "favorites": [
+      {
+        "Title": "Favorites.conf",
+        "SubTitle": "C:\\Flow-Launcher-Portable\\FlowLauncher\\app-2.0.2\\UserData\\Settings",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "hwin": [
+      {
+        "Title": "HWiNFO64.exe",
+        "SubTitle": "C:\\HWInfo\\hwi_833_5860",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "ff7re": [
+      {
+        "Title": "ff7rebirth.exe",
+        "SubTitle": "C:\\Games\\FINAL FANTASY VII REBIRTH",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "ppsspp": [
+      {
+        "Title": "PPSSPP",
+        "SubTitle": "",
+        "PluginID": "791FC278BA414111B8D1886DFE447410",
+        "RecordKey": null
+      }
+    ],
+    "need": [
+      {
+        "Title": "NeedForSpeedHeat.exe",
+        "SubTitle": "C:\\Program Files\\EA Games\\Need For Speed Heat",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "adrena": [
+      {
+        "Title": "AMD Software\uA789 Adrenalin Edition",
+        "SubTitle": "",
+        "PluginID": "791FC278BA414111B8D1886DFE447410",
+        "RecordKey": null
+      }
+    ],
+    "sudachi": [
+      {
+        "Title": "sudachi.exe",
+        "SubTitle": "C:\\Users\\jv232\\Downloads\\sudachi-windows-v1.0.15",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "games": [
+      {
+        "Title": "Games",
+        "SubTitle": "C:\\Games",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "gt": [
+      {
+        "Title": "Run Grand Theft Auto IV",
+        "SubTitle": "",
+        "PluginID": "791FC278BA414111B8D1886DFE447410",
+        "RecordKey": null
+      }
+    ],
+    "gow": [
+      {
+        "Title": "GoW.exe",
+        "SubTitle": "C:\\Games\\God of War",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ],
+    "hwinfo": [
+      {
+        "Title": "HWiNFO64.exe",
+        "SubTitle": "C:\\HWInfo\\hwi_833_5860",
+        "PluginID": "572be03c74c642baae319fc283e561a8",
+        "RecordKey": null
+      }
+    ]
+  }
+}

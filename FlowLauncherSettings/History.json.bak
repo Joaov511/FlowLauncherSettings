@@ -1,0 +1,1208 @@
+{
+  "Items": [
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-05-13T21:12:32.7916608-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-14T00:11:15.9364197-03:00"
+    },
+    {
+      "Query": "qbit",
+      "ExecutedDateTime": "2026-05-15T17:44:35.4356147-03:00"
+    },
+    {
+      "Query": "wifi",
+      "ExecutedDateTime": "2026-05-15T17:44:40.8545786-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-15T17:44:49.3527517-03:00"
+    },
+    {
+      "Query": "cmd",
+      "ExecutedDateTime": "2026-05-15T19:04:35.3997683-03:00"
+    },
+    {
+      "Query": "cal",
+      "ExecutedDateTime": "2026-05-15T19:39:20.0340924-03:00"
+    },
+    {
+      "Query": "win",
+      "ExecutedDateTime": "2026-05-15T23:01:38.7571616-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-15T23:02:15.2888912-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-05-15T23:30:22.8796453-03:00"
+    },
+    {
+      "Query": "cal",
+      "ExecutedDateTime": "2026-05-16T12:07:48.0396335-03:00"
+    },
+    {
+      "Query": "forzahori",
+      "ExecutedDateTime": "2026-05-16T13:45:28.3271947-03:00"
+    },
+    {
+      "Query": "forza",
+      "ExecutedDateTime": "2026-05-16T13:45:32.2055138-03:00"
+    },
+    {
+      "Query": "optisca",
+      "ExecutedDateTime": "2026-05-16T14:45:59.7855455-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-16T19:33:58.6202135-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-17T12:50:15.370444-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-17T12:50:18.2316036-03:00"
+    },
+    {
+      "Query": "forza",
+      "ExecutedDateTime": "2026-05-17T13:09:06.1912269-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-17T13:42:42.0307647-03:00"
+    },
+    {
+      "Query": "cal",
+      "ExecutedDateTime": "2026-05-17T15:08:50.4495396-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-17T15:26:24.4474026-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-17T19:09:15.726508-03:00"
+    },
+    {
+      "Query": "ste",
+      "ExecutedDateTime": "2026-05-17T19:59:30.5209121-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-17T23:44:21.8652747-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-18T18:02:35.448094-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-18T18:02:37.5383065-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-19T00:39:26.0581918-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-19T20:50:25.0390572-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-19T20:50:26.5114272-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-19T21:06:55.5779714-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-19T21:35:32.1774551-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-20T19:29:03.4436385-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-20T19:29:04.7401332-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-20T23:05:17.3901826-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-22T18:12:42.1787254-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-22T21:42:12.8709089-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-23T11:39:05.4435199-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-23T11:41:51.3264918-03:00"
+    },
+    {
+      "Query": "bl",
+      "ExecutedDateTime": "2026-05-23T11:41:57.373168-03:00"
+    },
+    {
+      "Query": "res",
+      "ExecutedDateTime": "2026-05-23T12:29:06.6355111-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-05-23T12:57:27.6964713-03:00"
+    },
+    {
+      "Query": "bw",
+      "ExecutedDateTime": "2026-05-23T13:43:59.7873603-03:00"
+    },
+    {
+      "Query": "blo",
+      "ExecutedDateTime": "2026-05-23T19:00:25.4703076-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-23T21:22:54.4414003-03:00"
+    },
+    {
+      "Query": "stea",
+      "ExecutedDateTime": "2026-05-23T23:08:43.6024825-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-24T01:05:31.7830438-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-24T02:22:59.9665132-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-24T02:24:55.3164361-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-24T11:14:52.0212446-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-05-24T11:17:32.551395-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-24T11:17:50.7374759-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-24T21:27:29.3704079-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-25T18:52:00.9928928-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-05-25T18:52:43.0939047-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-25T18:54:51.5102287-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-25T23:17:59.0398995-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-26T21:07:02.684716-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-26T21:07:06.4308951-03:00"
+    },
+    {
+      "Query": "bloons",
+      "ExecutedDateTime": "2026-05-26T21:07:56.8088989-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-26T21:46:34.2122458-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-27T21:15:26.5860258-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-28T00:40:25.8210781-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-28T20:24:51.0095686-03:00"
+    },
+    {
+      "Query": "steam",
+      "ExecutedDateTime": "2026-05-28T20:24:52.9351333-03:00"
+    },
+    {
+      "Query": "bl",
+      "ExecutedDateTime": "2026-05-28T20:25:15.3587074-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-28T20:25:22.4062398-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-28T23:40:06.8397677-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-29T17:33:47.8121494-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-29T17:34:12.3074667-03:00"
+    },
+    {
+      "Query": "blo",
+      "ExecutedDateTime": "2026-05-29T17:34:20.3374435-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-29T21:46:49.4452082-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-05-30T19:22:23.6057046-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-05-30T19:22:46.1207612-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-05-31T11:57:57.2947414-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-05-31T15:16:00.338718-03:00"
+    },
+    {
+      "Query": "adrena",
+      "ExecutedDateTime": "2026-06-01T17:44:19.3266435-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-01T17:45:04.9583405-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-01T17:45:17.8904283-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-06-01T17:45:20.1307851-03:00"
+    },
+    {
+      "Query": "blo",
+      "ExecutedDateTime": "2026-06-01T19:43:28.2655682-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-02T00:36:21.3711245-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-02T20:25:36.0139742-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-02T20:25:37.734807-03:00"
+    },
+    {
+      "Query": "msi",
+      "ExecutedDateTime": "2026-06-02T20:25:49.0272003-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-06-02T20:25:54.0912578-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-06-02T21:26:38.2485892-03:00"
+    },
+    {
+      "Query": "ste",
+      "ExecutedDateTime": "2026-06-02T21:26:41.5094397-03:00"
+    },
+    {
+      "Query": "res",
+      "ExecutedDateTime": "2026-06-02T21:27:16.1776599-03:00"
+    },
+    {
+      "Query": "blo",
+      "ExecutedDateTime": "2026-06-02T22:33:32.7764819-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-03T00:02:13.7432452-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-04T13:51:16.9593501-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-04T13:51:18.114667-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-06-04T13:51:52.420392-03:00"
+    },
+    {
+      "Query": "steam",
+      "ExecutedDateTime": "2026-06-04T18:54:15.6225731-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-06-04T18:54:37.0568076-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-04T20:00:48.3892703-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-06-04T22:52:29.47849-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-05T03:14:36.7438959-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-05T14:13:32.1788127-03:00"
+    },
+    {
+      "Query": "ste",
+      "ExecutedDateTime": "2026-06-05T14:16:05.9810653-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-05T21:51:53.5634262-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-05T22:45:25.4605843-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-05T22:45:26.9165254-03:00"
+    },
+    {
+      "Query": "blo",
+      "ExecutedDateTime": "2026-06-05T22:45:32.8746768-03:00"
+    },
+    {
+      "Query": "stre",
+      "ExecutedDateTime": "2026-06-05T23:42:39.148951-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-06T00:29:54.9606829-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-06T15:58:08.7867366-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-06-06T15:58:42.1186936-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-06T21:08:57.270604-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-07T13:17:32.2621945-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-07T13:17:58.7742356-03:00"
+    },
+    {
+      "Query": "res",
+      "ExecutedDateTime": "2026-06-07T18:50:38.9456454-03:00"
+    },
+    {
+      "Query": "optiscaler",
+      "ExecutedDateTime": "2026-06-07T20:18:00.7049656-03:00"
+    },
+    {
+      "Query": "mafia",
+      "ExecutedDateTime": "2026-06-07T20:20:03.7388273-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-07T20:25:20.9028799-03:00"
+    },
+    {
+      "Query": "mafia",
+      "ExecutedDateTime": "2026-06-07T20:25:31.2178131-03:00"
+    },
+    {
+      "Query": "adre",
+      "ExecutedDateTime": "2026-06-07T20:26:32.3826813-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-07T20:41:49.6627457-03:00"
+    },
+    {
+      "Query": "stre",
+      "ExecutedDateTime": "2026-06-07T20:48:05.6233766-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-07T21:37:37.1548905-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-08T19:27:21.388366-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-06-08T19:29:37.118749-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-08T19:29:39.236811-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-09T00:34:28.0273034-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-10T21:28:42.771921-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-10T21:28:43.9985742-03:00"
+    },
+    {
+      "Query": "blo",
+      "ExecutedDateTime": "2026-06-10T21:30:29.0471763-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-06-10T22:46:41.0286882-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-11T02:51:11.2128127-03:00"
+    },
+    {
+      "Query": "optiscaler",
+      "ExecutedDateTime": "2026-06-11T03:10:14.1018037-03:00"
+    },
+    {
+      "Query": "ch",
+      "ExecutedDateTime": "2026-06-11T03:16:23.7915954-03:00"
+    },
+    {
+      "Query": "displa",
+      "ExecutedDateTime": "2026-06-11T03:18:21.1519376-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-11T03:19:17.7489525-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-11T11:57:47.2742267-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-11T12:03:18.8142977-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-06-11T12:03:24.0247503-03:00"
+    },
+    {
+      "Query": "res",
+      "ExecutedDateTime": "2026-06-11T13:20:04.2905603-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-06-11T13:52:11.0606608-03:00"
+    },
+    {
+      "Query": "[",
+      "ExecutedDateTime": "2026-06-11T13:59:49.8241548-03:00"
+    },
+    {
+      "Query": "optiscaler",
+      "ExecutedDateTime": "2026-06-11T16:15:33.0707883-03:00"
+    },
+    {
+      "Query": "optis",
+      "ExecutedDateTime": "2026-06-11T16:15:35.1907377-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-11T17:38:16.221252-03:00"
+    },
+    {
+      "Query": "ste",
+      "ExecutedDateTime": "2026-06-11T18:18:30.0711774-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-06-11T22:57:33.2975976-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-12T00:35:10.748771-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-12T12:51:46.1372643-03:00"
+    },
+    {
+      "Query": "rta",
+      "ExecutedDateTime": "2026-06-12T12:51:53.3618782-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-12T12:51:55.490244-03:00"
+    },
+    {
+      "Query": "bloo",
+      "ExecutedDateTime": "2026-06-12T13:22:54.296681-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-06-12T14:13:13.4519875-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-12T14:38:43.934763-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-12T15:10:45.7513285-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-12T16:30:08.4254343-03:00"
+    },
+    {
+      "Query": "apps",
+      "ExecutedDateTime": "2026-06-12T16:51:56.2435319-03:00"
+    },
+    {
+      "Query": "plague",
+      "ExecutedDateTime": "2026-06-12T18:14:29.4409779-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-12T18:15:25.5138077-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-12T18:26:46.4303919-03:00"
+    },
+    {
+      "Query": "cmd",
+      "ExecutedDateTime": "2026-06-12T18:59:39.1552757-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-12T23:30:36.4189524-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-13T13:09:36.3309018-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-13T16:31:54.1102714-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-14T14:11:57.364242-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-14T14:11:59.2409565-03:00"
+    },
+    {
+      "Query": "007Fi",
+      "ExecutedDateTime": "2026-06-14T14:27:07.3173616-03:00"
+    },
+    {
+      "Query": "00",
+      "ExecutedDateTime": "2026-06-14T14:27:11.0096566-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-14T14:28:03.0958181-03:00"
+    },
+    {
+      "Query": "00",
+      "ExecutedDateTime": "2026-06-14T14:28:07.4702093-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-14T18:09:34.3787669-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-15T00:50:33.2226098-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-15T23:10:01.1463043-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-15T23:10:02.6168498-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-15T23:28:48.7725745-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-17T21:15:01.9242752-03:00"
+    },
+    {
+      "Query": "rt",
+      "ExecutedDateTime": "2026-06-17T21:24:54.1404642-03:00"
+    },
+    {
+      "Query": "apps",
+      "ExecutedDateTime": "2026-06-17T21:25:25.5724687-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-06-17T21:30:01.467379-03:00"
+    },
+    {
+      "Query": "res",
+      "ExecutedDateTime": "2026-06-17T21:32:40.5740422-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-17T21:34:13.9430564-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-17T23:18:38.2025365-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-18T19:29:24.9390859-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-18T19:29:26.1149109-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-18T23:36:20.910165-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-20T17:28:07.2795395-03:00"
+    },
+    {
+      "Query": "cal",
+      "ExecutedDateTime": "2026-06-20T17:53:37.7126441-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-20T18:12:46.778504-03:00"
+    },
+    {
+      "Query": "adrena",
+      "ExecutedDateTime": "2026-06-20T21:10:55.2373154-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-20T21:37:33.2626612-03:00"
+    },
+    {
+      "Query": "start",
+      "ExecutedDateTime": "2026-06-21T11:11:53.7143763-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-21T11:12:11.4908252-03:00"
+    },
+    {
+      "Query": "revo",
+      "ExecutedDateTime": "2026-06-21T11:17:28.0585395-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-21T12:33:18.850029-03:00"
+    },
+    {
+      "Query": "res",
+      "ExecutedDateTime": "2026-06-21T12:33:58.8197635-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-06-21T13:34:01.3839124-03:00"
+    },
+    {
+      "Query": "sett",
+      "ExecutedDateTime": "2026-06-21T13:34:13.5996605-03:00"
+    },
+    {
+      "Query": "007",
+      "ExecutedDateTime": "2026-06-21T13:37:05.8108535-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-21T13:37:28.5164736-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-21T13:37:43.5119896-03:00"
+    },
+    {
+      "Query": "007",
+      "ExecutedDateTime": "2026-06-21T13:37:47.7765075-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-21T13:44:43.7697636-03:00"
+    },
+    {
+      "Query": "rest",
+      "ExecutedDateTime": "2026-06-21T13:45:44.2585081-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-21T14:33:08.1359286-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-21T14:33:10.7254849-03:00"
+    },
+    {
+      "Query": "rest",
+      "ExecutedDateTime": "2026-06-21T14:33:37.0335073-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-21T16:33:33.4887132-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-21T16:33:39.3712842-03:00"
+    },
+    {
+      "Query": "plague",
+      "ExecutedDateTime": "2026-06-21T16:33:45.647343-03:00"
+    },
+    {
+      "Query": "displ",
+      "ExecutedDateTime": "2026-06-21T16:36:07.7221456-03:00"
+    },
+    {
+      "Query": "plague",
+      "ExecutedDateTime": "2026-06-21T16:36:17.1057877-03:00"
+    },
+    {
+      "Query": "displ",
+      "ExecutedDateTime": "2026-06-21T16:38:16.0430949-03:00"
+    },
+    {
+      "Query": "plague",
+      "ExecutedDateTime": "2026-06-21T16:38:26.0756889-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-22T00:32:21.2944563-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-22T17:46:15.6420064-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-22T17:46:18.6181171-03:00"
+    },
+    {
+      "Query": "star",
+      "ExecutedDateTime": "2026-06-22T23:02:30.966397-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-22T23:18:55.4186186-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-23T18:14:39.8350228-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-23T18:14:41.6760209-03:00"
+    },
+    {
+      "Query": "stea",
+      "ExecutedDateTime": "2026-06-23T18:19:20.1328097-03:00"
+    },
+    {
+      "Query": "borderlan",
+      "ExecutedDateTime": "2026-06-23T18:22:19.9225093-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-23T18:24:53.5328844-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-23T18:26:57.6008964-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-23T18:27:01.4897628-03:00"
+    },
+    {
+      "Query": "kill bor",
+      "ExecutedDateTime": "2026-06-23T18:47:54.2385287-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-23T18:47:56.6966067-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-23T18:47:59.6806079-03:00"
+    },
+    {
+      "Query": "optisca",
+      "ExecutedDateTime": "2026-06-23T22:47:49.2449653-03:00"
+    },
+    {
+      "Query": "optiscaler",
+      "ExecutedDateTime": "2026-06-23T22:48:10.2411291-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-23T22:49:52.2401622-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-23T22:51:55.4783371-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-23T23:22:16.5407778-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-23T23:26:10.3436105-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-24T18:00:31.2069801-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-24T18:00:32.6501363-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-24T19:37:23.1846605-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-24T19:37:25.9977584-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-24T20:12:15.1334258-03:00"
+    },
+    {
+      "Query": "note",
+      "ExecutedDateTime": "2026-06-24T21:42:35.3833606-03:00"
+    },
+    {
+      "Query": "edge",
+      "ExecutedDateTime": "2026-06-24T23:55:56.0618295-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-25T00:04:57.5090127-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-25T00:16:20.8038715-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-25T17:48:00.7025953-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-25T17:48:02.1212724-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-25T19:06:23.3395453-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-25T19:06:26.207224-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-25T19:49:34.6673527-03:00"
+    },
+    {
+      "Query": "stem",
+      "ExecutedDateTime": "2026-06-25T19:58:36.5273818-03:00"
+    },
+    {
+      "Query": "[",
+      "ExecutedDateTime": "2026-06-25T20:46:57.5712969-03:00"
+    },
+    {
+      "Query": "bw",
+      "ExecutedDateTime": "2026-06-25T20:48:42.4877907-03:00"
+    },
+    {
+      "Query": "power",
+      "ExecutedDateTime": "2026-06-25T20:49:44.4561723-03:00"
+    },
+    {
+      "Query": "bw",
+      "ExecutedDateTime": "2026-06-25T20:50:13.9096169-03:00"
+    },
+    {
+      "Query": "vera",
+      "ExecutedDateTime": "2026-06-25T20:51:09.8142088-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-25T21:30:35.4345569-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-26T17:50:07.0378416-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-26T17:50:08.301887-03:00"
+    },
+    {
+      "Query": "steam",
+      "ExecutedDateTime": "2026-06-26T18:04:58.1837631-03:00"
+    },
+    {
+      "Query": "path",
+      "ExecutedDateTime": "2026-06-26T18:10:24.0165734-03:00"
+    },
+    {
+      "Query": "prton",
+      "ExecutedDateTime": "2026-06-26T19:01:18.7878768-03:00"
+    },
+    {
+      "Query": "torch",
+      "ExecutedDateTime": "2026-06-26T19:45:14.0568716-03:00"
+    },
+    {
+      "Query": "res",
+      "ExecutedDateTime": "2026-06-26T19:51:09.7909311-03:00"
+    },
+    {
+      "Query": "ste",
+      "ExecutedDateTime": "2026-06-26T19:54:57.5153812-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-26T20:19:46.4705353-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-26T20:19:51.6965422-03:00"
+    },
+    {
+      "Query": "border",
+      "ExecutedDateTime": "2026-06-26T20:20:03.6878569-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-26T21:42:03.0712486-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-26T22:23:31.072327-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-26T22:23:32.6354971-03:00"
+    },
+    {
+      "Query": "revo",
+      "ExecutedDateTime": "2026-06-26T22:23:46.8938525-03:00"
+    },
+    {
+      "Query": "epic",
+      "ExecutedDateTime": "2026-06-26T22:24:49.8602173-03:00"
+    },
+    {
+      "Query": "qbit",
+      "ExecutedDateTime": "2026-06-26T22:29:45.4534384-03:00"
+    },
+    {
+      "Query": "rest",
+      "ExecutedDateTime": "2026-06-26T22:31:50.170089-03:00"
+    },
+    {
+      "Query": "start",
+      "ExecutedDateTime": "2026-06-26T22:34:49.8237247-03:00"
+    },
+    {
+      "Query": "proton",
+      "ExecutedDateTime": "2026-06-26T22:35:02.4461728-03:00"
+    },
+    {
+      "Query": "qbit",
+      "ExecutedDateTime": "2026-06-26T22:39:31.5199755-03:00"
+    },
+    {
+      "Query": "sh",
+      "ExecutedDateTime": "2026-06-27T00:05:21.3193002-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-27T18:55:59.7228169-03:00"
+    },
+    {
+      "Query": "grim dawn",
+      "ExecutedDateTime": "2026-06-27T19:36:40.78683-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-27T19:36:42.3443716-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-06-27T20:39:33.4650005-03:00"
+    },
+    {
+      "Query": "ste",
+      "ExecutedDateTime": "2026-06-28T00:15:43.2754509-03:00"
+    },
+    {
+      "Query": "displ",
+      "ExecutedDateTime": "2026-06-28T00:37:48.6581734-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-28T03:25:40.4780927-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-28T10:55:33.7681289-03:00"
+    },
+    {
+      "Query": "qbit",
+      "ExecutedDateTime": "2026-06-28T11:46:18.5571-03:00"
+    },
+    {
+      "Query": "rest",
+      "ExecutedDateTime": "2026-06-28T11:47:28.5159537-03:00"
+    },
+    {
+      "Query": "cryst",
+      "ExecutedDateTime": "2026-06-28T13:05:20.7429357-03:00"
+    },
+    {
+      "Query": "horizon",
+      "ExecutedDateTime": "2026-06-28T13:16:32.9223414-03:00"
+    },
+    {
+      "Query": "rts",
+      "ExecutedDateTime": "2026-06-28T13:17:09.4542043-03:00"
+    },
+    {
+      "Query": "optiscalerCli",
+      "ExecutedDateTime": "2026-06-28T13:38:28.1192424-03:00"
+    },
+    {
+      "Query": "optis",
+      "ExecutedDateTime": "2026-06-28T13:38:31.1232929-03:00"
+    },
+    {
+      "Query": "qbit",
+      "ExecutedDateTime": "2026-06-28T13:39:01.455848-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-28T13:39:36.2177203-03:00"
+    },
+    {
+      "Query": "hori",
+      "ExecutedDateTime": "2026-06-28T13:39:40.2550551-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-28T13:40:39.3467672-03:00"
+    },
+    {
+      "Query": "steam",
+      "ExecutedDateTime": "2026-06-28T13:40:50.861543-03:00"
+    },
+    {
+      "Query": "qbit",
+      "ExecutedDateTime": "2026-06-28T13:41:42.5325915-03:00"
+    },
+    {
+      "Query": "fire",
+      "ExecutedDateTime": "2026-06-28T13:42:06.6200453-03:00"
+    },
+    {
+      "Query": "diablo",
+      "ExecutedDateTime": "2026-06-28T14:24:10.2141926-03:00"
+    },
+    {
+      "Query": "chr",
+      "ExecutedDateTime": "2026-06-28T19:18:20.0275547-03:00"
+    },
+    {
+      "Query": "em",
+      "ExecutedDateTime": "2026-06-28T19:18:32.8326827-03:00"
+    },
+    {
+      "Query": "vpn",
+      "ExecutedDateTime": "2026-06-28T19:19:08.4362754-03:00"
+    },
+    {
+      "Query": "shut",
+      "ExecutedDateTime": "2026-06-29T00:28:11.8534014-03:00"
+    }
+  ]
+}

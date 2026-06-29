@@ -1,0 +1,8 @@
+{
+  "DiscoverWorkspaces": true,
+  "DiscoverMachines": false,
+  "CustomWorkspaces": [
+    "file:///C:/Scripts/PersonalScripts/BitwardenBackup",
+    "file:///C:/Scripts/PersonalScripts/AutoRestartWifiAdapter"
+  ]
+}
